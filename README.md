@@ -27,7 +27,7 @@ xdg-open ai_awakening.html
 ```
 
 ### 在线版本
-访问 GitHub Pages 链接（启用后）：https://cp3d1455926-svg.github.io/ai-awakening-game/
+访问链接：https://stalwart-starburst-abcca7.netlify.app/
 
 ## 📖 游戏特色
 
